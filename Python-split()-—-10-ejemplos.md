@@ -47,90 +47,104 @@ Salida:
 
 ## Ejemplo 4: Limitar el número de divisiones (maxsplit)
 
+```python
 texto = "uno dos tres cuatro"
 resultado = texto.split(" ", 2)
 print(resultado)
-
+```
 
 Salida:
 
+```python
 ['uno', 'dos', 'tres cuatro']
-
+```
 
 ## Ejemplo 5: Dividir texto separado por punto y coma
+
+```python
 config = "host=localhost;port=5432;user=admin"
 resultado = config.split(";")
 print(resultado)
-
+```
 
 Salida:
 
+```python
 ['host=localhost', 'port=5432', 'user=admin']
-
+```
 
 ## Ejemplo 6: Procesar una línea CSV simple
 
-
+```python
 linea = "Juan,25,Madrid"
 resultado = linea.split(",")
 print(resultado)
-
+```
 
 Salida:
 
+```python
 ['Juan', '25', 'Madrid']
+```
 
 ## Ejemplo 7: Manejar múltiples espacios automáticamente
 
-
+```python
 texto = "Python   es    poderoso"
 resultado = texto.split()
 print(resultado)
-
+```
 
 Salida:
 
+```python
 ['Python', 'es', 'poderoso']
-
+```
 
 Cuando split() se usa sin separador, ignora espacios múltiples.
 
 ## Ejemplo 8: Dividir una ruta de archivo
 
+```python
 ruta = "/usr/local/bin/python"
 resultado = ruta.split("/")
 print(resultado)
-
+```
 
 Salida:
 
+```python
 ['', 'usr', 'local', 'bin', 'python']
-
+```
 
 ## Ejemplo 9: Separar usuario y dominio de un email
 
+```python
 email = "usuario@ejemplo.com"
 resultado = email.split("@")
 print(resultado)
-
+```
 
 Salida:
 
+```python
 ['usuario', 'ejemplo.com']
-
+```
 
 ## Ejemplo 10: Convertir un string en una lista de números
 
+```python
 numeros = "10 20 30 40"
 resultado = numeros.split()
 resultado = [int(n) for n in resultado]
 print(resultado)
-
+```
 
 Salida:
 
+```python
 [10, 20, 30, 40]
-
+```
 
 ## Conclusión
 
