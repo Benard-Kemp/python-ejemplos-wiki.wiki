@@ -30,3 +30,17 @@ datos = "rojo,verde,azul"
 resultado = datos.split(",")
 print(resultado)
 ```
+
+## Ejemplo 3: Dividir una fecha
+
+```python
+fecha = "2026-01-10"
+resultado = fecha.split("-")
+print(resultado)
+```
+
+Salida:
+
+```python
+['2026', '01', '10']
+```
