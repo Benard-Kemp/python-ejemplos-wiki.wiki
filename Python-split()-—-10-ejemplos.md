@@ -1,0 +1,24 @@
+# Python `split()` — 10 ejemplos prácticos con resultados
+
+El método `split()` en Python se utiliza para **dividir una cadena de texto en partes más pequeñas**, basándose en un separador específico.  
+Siempre devuelve una **lista de strings**.
+
+## Sintaxis
+
+```python
+texto.split(separador, maxsplit)
+```
+
+## Ejemplo 1: Dividir una frase por espacios (caso por defecto)
+
+```
+texto = "Aprender Python es muy útil"
+resultado = texto.split()
+print(resultado)
+```
+
+Salida:
+
+```python
+['Aprender', 'Python', 'es', 'muy', 'útil']
+
