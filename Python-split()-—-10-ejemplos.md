@@ -11,7 +11,7 @@ texto.split(separador, maxsplit)
 
 ## Ejemplo 1: Dividir una frase por espacios (caso por defecto)
 
-```
+```python
 texto = "Aprender Python es muy útil"
 resultado = texto.split()
 print(resultado)
@@ -21,4 +21,12 @@ Salida:
 
 ```python
 ['Aprender', 'Python', 'es', 'muy', 'útil']
+```
 
+## Ejemplo 2: Dividir usando una coma como separador
+
+```python
+datos = "rojo,verde,azul"
+resultado = datos.split(",")
+print(resultado)
+```
