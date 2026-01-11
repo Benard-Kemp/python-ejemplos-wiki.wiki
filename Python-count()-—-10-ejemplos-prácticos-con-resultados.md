@@ -10,7 +10,7 @@ Es muy útil para análisis de texto, validaciones y conteo de ocurrencias.
 ```python
 texto.count(valor, start, end)
 valor: texto o carácter a contar
-```python
+```
 
 start (opcional): posición inicial
 end (opcional): posición final
