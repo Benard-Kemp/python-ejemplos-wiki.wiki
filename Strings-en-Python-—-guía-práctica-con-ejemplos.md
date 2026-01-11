@@ -1,0 +1,58 @@
+# Strings en Python — guía práctica con ejemplos
+
+Esta sección de la Wiki cubre los **métodos y operaciones más importantes para trabajar con strings en Python**, usando ejemplos prácticos y resultados reales.
+
+Los strings son fundamentales para:
+- Procesar texto
+- Validar entradas de usuario
+- Leer y limpiar datos
+- Mostrar información de forma clara
+
+---
+
+## 📚 Contenido del bloque: Strings en Python
+
+### Métodos básicos
+- [Python split() — 10 ejemplos prácticos con resultados](Python-split-10-ejemplos)
+- [Python replace() — 10 ejemplos prácticos con resultados](Python-replace-10-ejemplos)
+- [Python join() — 10 ejemplos prácticos con resultados](Python-join-10-ejemplos)
+- [Python strip() — 10 ejemplos prácticos con resultados](Python-strip-10-ejemplos)
+
+### Normalización y formato
+- [Python upper() y lower() — 10 ejemplos prácticos](Python-upper-lower-10-ejemplos)
+- [Python capitalize() y title() — 10 ejemplos prácticos](Python-capitalize-title-10-ejemplos)
+- [Python format() y f-strings — 10 ejemplos prácticos](Python-format-fstrings-10-ejemplos)
+
+### Búsqueda y validación
+- [Python startswith() y endswith() — 10 ejemplos prácticos](Python-startswith-endswith-10-ejemplos)
+- [Python find() e index() — 10 ejemplos prácticos](Python-find-index-10-ejemplos)
+- [Python count() — 10 ejemplos prácticos](Python-count-10-ejemplos)
+- [Python splitlines() — 10 ejemplos prácticos](Python-splitlines-10-ejemplos)
+- [Python in — 10 ejemplos prácticos](Python-in-10-ejemplos)
+- [Python isdigit(), isalpha(), isalnum() — 10 ejemplos prácticos](Python-isdigit-isalpha-isalnum-10-ejemplos)
+
+### Buenas prácticas
+- [Python replace() vs strip() — cuándo usar cada uno](Python-replace-vs-strip)
+- [Errores comunes con strings en Python (y cómo evitarlos)](Errores-comunes-strings-python)
+
+---
+
+## ✅ Qué deberías dominar después de este bloque
+
+- Limpieza y normalización de texto
+- Comparaciones seguras
+- Validaciones básicas
+- Formateo moderno de strings
+- Evitar errores comunes
+
+Una vez dominados los strings, el siguiente paso natural es trabajar con **listas**.
+
+➡️ **Siguiente categoría:** *Listas en Python*
+
+---
+
+### 📌 Sobre esta Wiki
+
+Esta Wiki está diseñada como una referencia práctica y progresiva de Python en español, con ejemplos claros y resultados reales.
+
+📘 Inicio de la Wiki: [Home](Home)
