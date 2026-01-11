@@ -24,7 +24,7 @@ Los strings son fundamentales para:
 - [Python format() y f-strings — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-format()-y-f%E2%80%90strings-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 
 ### Búsqueda y validación
-- [Python startswith() y endswith() — 10 ejemplos prácticos](Python-startswith-endswith-10-ejemplos)
+- [Python startswith() y endswith() — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-startswith()-y-endswith()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [Python find() e index() — 10 ejemplos prácticos](Python-find-index-10-ejemplos)
 - [Python count() — 10 ejemplos prácticos](Python-count-10-ejemplos)
 - [Python splitlines() — 10 ejemplos prácticos](Python-splitlines-10-ejemplos)
