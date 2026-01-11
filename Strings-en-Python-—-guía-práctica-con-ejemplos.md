@@ -33,7 +33,7 @@ Los strings son fundamentales para:
 
 ### Buenas prácticas
 - [Python replace() vs strip() — cuándo usar cada uno](Python-replace-vs-strip)
-- [Errores comunes con strings en Python (y cómo evitarlos)](Errores-comunes-strings-python)
+- [Errores comunes con strings en Python (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-strings-en-Python-(y-c%C3%B3mo-evitarlos))
 
 ---
 
