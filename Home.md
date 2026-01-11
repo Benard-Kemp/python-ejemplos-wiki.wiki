@@ -44,7 +44,7 @@ Métodos, validaciones y buenas prácticas para trabajar con texto.
 
 Estructuras de datos fundamentales para trabajar con colecciones.
 
-- [Listas en Python — 10 ejemplos prácticos con resultados](Listas-en-Python-10-ejemplos)
+- [Listas en Python — 10 ejemplos prácticos con resultados](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Listas-en-Python-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 
 *(Más contenido sobre listas en preparación)*
 
