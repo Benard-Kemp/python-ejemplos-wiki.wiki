@@ -14,7 +14,7 @@ Los strings son fundamentales para:
 
 ### Métodos básicos
 - [Python split() — 10 ejemplos prácticos con resultados](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-split()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
-- [Python replace() — 10 ejemplos prácticos con resultados](Python-replace-10-ejemplos)
+- [Python replace() — 10 ejemplos prácticos con resultados](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-replace()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [Python join() — 10 ejemplos prácticos con resultados](Python-join-10-ejemplos)
 - [Python strip() — 10 ejemplos prácticos con resultados](Python-strip-10-ejemplos)
 
