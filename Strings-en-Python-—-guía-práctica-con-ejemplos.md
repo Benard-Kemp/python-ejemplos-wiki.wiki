@@ -28,7 +28,7 @@ Los strings son fundamentales para:
 - [Python find() e index() — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-find()-e-index()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [Python count() — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-count()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [Python splitlines() — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-splitlines()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
-- [Python in — 10 ejemplos prácticos](Python-in-10-ejemplos)
+- [Python in — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-in-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [Python isdigit(), isalpha(), isalnum() — 10 ejemplos prácticos](Python-isdigit-isalpha-isalnum-10-ejemplos)
 
 ### Buenas prácticas
