@@ -17,7 +17,7 @@ Aquí encontrarás ejemplos claros y prácticos de los métodos, funciones y est
 - [10 ejemplos del método capitalize() y title() en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-capitalize()-y-title()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [10 ejemplos del método isdigit(), isalpha() e isalnum() en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-isdigit(),-isalpha(),-isalnum()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [10 ejemplos del método format() y f-strings en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-format()-y-f%E2%80%90strings-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
-- [10 ejemplos del operador 'in' en Python]()
+- [10 ejemplos del operador 'in' en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-in-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 
 ## Próximamente
 - replace()
