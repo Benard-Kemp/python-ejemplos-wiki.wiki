@@ -6,7 +6,7 @@ Aquí encontrarás ejemplos claros y prácticos de los métodos, funciones y est
 
 ## Métodos de strings
 - [10 ejemplos del método split() en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-split()-%E2%80%94-10-ejemplos)
-- [10 ejemplos del método replace() en Python()
+- [10 ejemplos del método replace() en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-replace()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 
 ## Próximamente
 - replace()
