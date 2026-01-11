@@ -20,7 +20,7 @@ Los strings son fundamentales para:
 
 ### Normalización y formato
 - [Python upper() y lower() — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-upper()-y-lower()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
-- [Python capitalize() y title() — 10 ejemplos prácticos](Python-capitalize-title-10-ejemplos)
+- [Python capitalize() y title() — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-capitalize()-y-title()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [Python format() y f-strings — 10 ejemplos prácticos](Python-format-fstrings-10-ejemplos)
 
 ### Búsqueda y validación
