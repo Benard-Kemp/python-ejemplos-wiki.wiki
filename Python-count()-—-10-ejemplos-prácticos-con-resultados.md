@@ -13,6 +13,7 @@ valor: texto o carácter a contar
 ```
 
 start (opcional): posición inicial
+
 end (opcional): posición final
 
 ## Ejemplo 1: Contar una palabra en un texto
