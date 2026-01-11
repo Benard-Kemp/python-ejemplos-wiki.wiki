@@ -37,6 +37,7 @@ Métodos, validaciones y buenas prácticas para trabajar con texto.
 ### Buenas prácticas
 - [Python replace() vs strip() — cuándo usar cada uno](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-replace()-vs-strip()-%E2%80%94-cu%C3%A1ndo-usar-cada-uno)
 - [Errores comunes con strings en Python (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-strings-en-Python-(y-c%C3%B3mo-evitarlos))
+- [List comprehension — 10 ejemplos prácticos]()
 
 ---
 
