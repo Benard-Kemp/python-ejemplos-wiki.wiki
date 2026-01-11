@@ -32,7 +32,7 @@ Los strings son fundamentales para:
 - [Python isdigit(), isalpha(), isalnum() — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-isdigit(),-isalpha(),-isalnum()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 
 ### Buenas prácticas
-- [Python replace() vs strip() — cuándo usar cada uno](Python-replace-vs-strip)
+- [Python replace() vs strip() — cuándo usar cada uno](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-replace()-vs-strip()-%E2%80%94-cu%C3%A1ndo-usar-cada-uno)
 - [Errores comunes con strings en Python (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-strings-en-Python-(y-c%C3%B3mo-evitarlos))
 
 ---
