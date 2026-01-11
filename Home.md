@@ -11,6 +11,7 @@ Aquí encontrarás ejemplos claros y prácticos de los métodos, funciones y est
 - [10 ejemplos del método strip() en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-strip()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [10 ejemplos del método lower() y upper() en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-upper()-y-lower()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [10 ejemplos del método startswith() y endswith() en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-startswith()-y-endswith()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
+- [10 ejemplos del método splitlines() en Python]()
 - [10 ejemplos del método find() e index() en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-find()-e-index()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 
 ## Próximamente
