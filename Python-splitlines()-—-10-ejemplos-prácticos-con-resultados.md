@@ -139,7 +139,7 @@ Salida:
 Error 1 | Error 2 | Error 3
 ```
 
-# Ejemplo 10: Leer y procesar líneas de logs
+## Ejemplo 10: Leer y procesar líneas de logs
 
 ```python
 log = "INFO Inicio\nWARNING Memoria baja\nERROR Fallo crítico"
