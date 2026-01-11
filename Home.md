@@ -37,7 +37,7 @@ Métodos, validaciones y buenas prácticas para trabajar con texto.
 ### Buenas prácticas
 - [Python replace() vs strip() — cuándo usar cada uno](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-replace()-vs-strip()-%E2%80%94-cu%C3%A1ndo-usar-cada-uno)
 - [Errores comunes con strings en Python (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-strings-en-Python-(y-c%C3%B3mo-evitarlos))
-- [List comprehension — 10 ejemplos prácticos]()
+
 
 ---
 
@@ -48,7 +48,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 - [Listas en Python — 10 ejemplos prácticos con resultados](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Listas-en-Python-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [Listas en Python — métodos append(), extend(), insert()](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Listas-en-Python-%E2%80%94-m%C3%A9todos-append(),-extend(),-insert())
 - [Listas en Python — remove(), pop(), clear()](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Listas-en-Python-%E2%80%94-remove(),-pop(),-clear())
-
+- [List comprehension — 10 ejemplos prácticos]()
 
 *(Más contenido sobre listas en preparación)*
 
