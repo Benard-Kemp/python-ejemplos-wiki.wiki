@@ -26,7 +26,7 @@ Los strings son fundamentales para:
 ### Búsqueda y validación
 - [Python startswith() y endswith() — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-startswith()-y-endswith()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [Python find() e index() — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-find()-e-index()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
-- [Python count() — 10 ejemplos prácticos](Python-count-10-ejemplos)
+- [Python count() — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Python-count()-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [Python splitlines() — 10 ejemplos prácticos](Python-splitlines-10-ejemplos)
 - [Python in — 10 ejemplos prácticos](Python-in-10-ejemplos)
 - [Python isdigit(), isalpha(), isalnum() — 10 ejemplos prácticos](Python-isdigit-isalpha-isalnum-10-ejemplos)
