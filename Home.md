@@ -64,7 +64,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 
 ## 📋 Diccionarios en Python
 
-- []()
+- [Diccionarios en Python — 10 ejemplos prácticos con resultados]()
 
 
 *(Más contenido sobre listas en preparación)*
