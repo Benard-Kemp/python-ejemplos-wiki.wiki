@@ -60,6 +60,13 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 - [Errores comunes con tuplas en Python (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-tuplas-en-Python-(y-c%C3%B3mo-evitarlos))
 - [Ejercicios prácticos de listas y tuplas (con soluciones)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Ejercicios-pr%C3%A1cticos-de-listas-y-tuplas-(con-soluciones))
 
+---
+
+## 📋 Diccionarios en Python
+
+- []()
+
+
 *(Más contenido sobre listas en preparación)*
 
 ---
