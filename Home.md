@@ -87,7 +87,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 
 
 - [Control de flujo en Python — `if`, `elif`, `else` (10 ejemplos prácticos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Control-de-flujo-en-Python-%E2%80%94-%60if%60,-%60elif%60,-%60else%60-(10-ejemplos-pr%C3%A1cticos))
-- []()
+- [Bucles en Python — `for` y `while` (10 ejemplos prácticos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Bucles-en-Python-%E2%80%94-%60for%60-y-%60while%60-(10-ejemplos-pr%C3%A1cticos))
 - []()
 
 *(Más contenido en preparación - 12 Enero 2026)*
