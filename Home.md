@@ -70,6 +70,11 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 - [Ejercicios prácticos de diccionarios (con soluciones)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Ejercicios-pr%C3%A1cticos-de-diccionarios-(con-soluciones))
 - [Diccionarios vs listas — cuándo usar cada uno](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Diccionarios-vs-listas-%E2%80%94-cu%C3%A1ndo-usar-cada-uno)
 - [Diccionarios anidados — patrones comunes y errores](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Diccionarios-anidados-%E2%80%94-patrones-comunes-y-errores)
+
+---
+
+## 📋 Sets en Python
+
 -[]()
 
 
