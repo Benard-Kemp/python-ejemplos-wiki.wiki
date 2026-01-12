@@ -86,7 +86,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 ## Control de flujo en Python
 
 
-- []()
+- [Control de flujo en Python — `if`, `elif`, `else` (10 ejemplos prácticos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Control-de-flujo-en-Python-%E2%80%94-%60if%60,-%60elif%60,-%60else%60-(10-ejemplos-pr%C3%A1cticos))
 - []()
 - []()
 
