@@ -81,8 +81,16 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 - [Sets vs listas vs diccionarios — comparativa práctica](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Sets-vs-listas-vs-diccionarios-%E2%80%94-comparativa-pr%C3%A1ctica)
 - [frozenset en Python — cuándo usarlo](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/frozenset-en-Python-%E2%80%94-cu%C3%A1ndo-usarlo)
 
+---
 
-*(Más contenido sobre listas en preparación)*
+## Control de flujo en Python
+
+
+- []()
+- []()
+- []()
+
+*(Más contenido en preparación - 12 Enero 2026)*
 
 ---
 
