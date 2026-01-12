@@ -75,7 +75,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 
 ## 📋 Sets en Python
 
--[]()
+-[Sets en Python — 10 ejemplos prácticos]()
 
 
 
