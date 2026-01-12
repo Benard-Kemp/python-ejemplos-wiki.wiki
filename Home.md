@@ -66,7 +66,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 
 - [Diccionarios en Python — 10 ejemplos prácticos con resultados](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Diccionarios-en-Python-%E2%80%94-10-ejemplos-pr%C3%A1cticos-con-resultados)
 - [Diccionarios en Python — métodos `keys()`, `values()` y `items()` (en profundidad)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Diccionarios-en-Python-%E2%80%94-m%C3%A9todos-%60keys()%60,-%60values()%60-y-%60items()%60-(en-profundidad))
-- [Errores comunes con diccionarios en Python (y cómo evitarlos)]()
+- [Errores comunes con diccionarios en Python (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-diccionarios-en-Python-(y-c%C3%B3mo-evitarlos))
 
 
 *(Más contenido sobre listas en preparación)*
