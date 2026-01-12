@@ -50,7 +50,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 - [Listas en Python — remove(), pop(), clear()](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Listas-en-Python-%E2%80%94-remove(),-pop(),-clear())
 - [List comprehension — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/List-comprehension-%E2%80%94-10-ejemplos-pr%C3%A1cticos)
 - [Errores comunes con listas en Python (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-listas-en-Python-(y-c%C3%B3mo-evitarlos))
-- [Listas vs tuplas — cuándo usar cada una]()
+- [Listas vs tuplas — cuándo usar cada una](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Listas-vs-tuplas-%E2%80%94-cu%C3%A1ndo-usar-cada-una)
 
 *(Más contenido sobre listas en preparación)*
 
