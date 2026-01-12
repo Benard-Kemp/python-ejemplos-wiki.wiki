@@ -75,8 +75,8 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 
 ## 📋 Sets en Python
 
--[Sets en Python — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Sets-en-Python-%E2%80%94-10-ejemplos-pr%C3%A1cticos)
-
+- [Sets en Python — 10 ejemplos prácticos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Sets-en-Python-%E2%80%94-10-ejemplos-pr%C3%A1cticos)
+- [Errores comunes con sets en Python (y cómo evitarlos)]()
 
 
 *(Más contenido sobre listas en preparación)*
