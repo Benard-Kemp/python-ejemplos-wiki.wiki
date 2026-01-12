@@ -79,6 +79,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 - [Errores comunes con sets en Python (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-sets-en-Python-(y-c%C3%B3mo-evitarlos))
 - [Ejercicios prácticos de sets (con soluciones)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Ejercicios-pr%C3%A1cticos-de-sets-(con-soluciones))
 - [Sets vs listas vs diccionarios — comparativa práctica](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Sets-vs-listas-vs-diccionarios-%E2%80%94-comparativa-pr%C3%A1ctica)
+- [frozenset en Python — cuándo usarlo]()
 
 
 *(Más contenido sobre listas en preparación)*
