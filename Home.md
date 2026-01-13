@@ -92,6 +92,15 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 - [Errores comunes con bucles en Python (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-bucles-en-Python-(y-c%C3%B3mo-evitarlos))
 - [Ejercicios prácticos de bucles (con soluciones)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Ejercicios-pr%C3%A1cticos-de-bucles-(con-soluciones))
 
+---
+
+## Funciones en Python
+
+- [Funciones en Python — definición, argumentos y retorno]()
+- [Errores comunes con funciones en Python]()
+- [Ejercicios prácticos de funciones (con soluciones)]()
+
+
 *(Más contenido en preparación - 12 Enero 2026)*
 
 ---
