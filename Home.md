@@ -108,6 +108,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 
 - [Módulos y paquetes en Python — import y organización del código](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/M%C3%B3dulos-y-paquetes-en-Python-%E2%80%94-import-y-organizaci%C3%B3n-del-c%C3%B3digo)
 - [Errores comunes con módulos e imports (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-m%C3%B3dulos-e-imports-(y-c%C3%B3mo-evitarlos))
+- [Ejercicios prácticos de módulos y paquetes (con soluciones)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Ejercicios-pr%C3%A1cticos-de-m%C3%B3dulos-y-paquetes-(con-soluciones))
 
 
 *(Más contenido en preparación - 13 Enero 2026)*
