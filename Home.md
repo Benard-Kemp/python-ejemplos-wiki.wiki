@@ -90,6 +90,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 - [Bucles en Python — `for` y `while` (10 ejemplos prácticos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Bucles-en-Python-%E2%80%94-%60for%60-y-%60while%60-(10-ejemplos-pr%C3%A1cticos))
 - [break, continue y pass — control de bucles](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/break,-continue-y-pass-%E2%80%94-control-de-bucles)
 - [Errores comunes con bucles en Python (y cómo evitarlos)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-bucles-en-Python-(y-c%C3%B3mo-evitarlos))
+- [Ejercicios prácticos de bucles (con soluciones)]()
 
 *(Más contenido en preparación - 12 Enero 2026)*
 
