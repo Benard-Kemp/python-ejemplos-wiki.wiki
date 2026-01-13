@@ -96,7 +96,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 
 ## Funciones en Python
 
-- [Funciones en Python — definición, argumentos y retorno]()
+- [Funciones en Python — definición, argumentos y retorno](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Funciones-en-Python-%E2%80%94-definici%C3%B3n,-argumentos-y-retorno)
 - [Errores comunes con funciones en Python]()
 - [Ejercicios prácticos de funciones (con soluciones)]()
 
