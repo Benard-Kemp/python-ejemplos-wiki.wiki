@@ -99,6 +99,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 - [Funciones en Python — definición, argumentos y retorno](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Funciones-en-Python-%E2%80%94-definici%C3%B3n,-argumentos-y-retorno)
 - [Errores comunes con funciones en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Errores-comunes-con-funciones-en-Python-(y-c%C3%B3mo-evitarlos))
 - [Ejercicios prácticos de funciones (con soluciones)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Ejercicios-pr%C3%A1cticos-de-funciones-(con-soluciones))
+- [Argumentos *args y **kwargs — cuándo y cómo usarlos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Argumentos-*args-y-**kwargs-%E2%80%94-cu%C3%A1ndo-y-c%C3%B3mo-usarlos)
 
 
 *(Más contenido en preparación - 13 Enero 2026)*
