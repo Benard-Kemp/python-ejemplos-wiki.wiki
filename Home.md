@@ -106,7 +106,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 
 ## Módulos y paquetes en Python
 
-- []()
+- [Módulos y paquetes en Python — import y organización del código]()
 
 
 *(Más contenido en preparación - 13 Enero 2026)*
