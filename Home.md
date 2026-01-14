@@ -114,7 +114,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 
 ## Excepciones en Python
 
-- [Manejo de excepciones en Python — try, except, else, finally]()
+- [Manejo de excepciones en Python — try, except, else, finally](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Manejo-de-excepciones-en-Python-%E2%80%94-%60try%60,-%60except%60,-%60else%60,-%60finally%60)
 - [Errores comunes con excepciones (y cómo evitarlos)]()
 - [Ejercicios prácticos de excepciones (con soluciones)]()
 
