@@ -119,6 +119,15 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 - [Ejercicios prácticos de excepciones (con soluciones)](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Ejercicios-pr%C3%A1cticos-de-excepciones-(con-soluciones))
 - [Crear excepciones personalizadas en Python](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Crear-excepciones-personalizadas-en-Python)
 
+---
+
+## Context managers en Python
+
+- [Context managers en Python — `with` y recursos]()
+- []()
+
+
+
 *(Más contenido en preparación - 14 Enero 2026)*
 
 ---
