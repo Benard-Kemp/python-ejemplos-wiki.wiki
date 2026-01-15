@@ -123,7 +123,7 @@ Estructuras de datos fundamentales para trabajar con colecciones.
 
 ## Context managers en Python
 
-- [Context managers en Python — `with` y recursos]()
+- [Context managers en Python — `with` y recursos](https://github.com/Benard-Kemp/python-ejemplos-wiki/wiki/Context-managers-en-Python-%E2%80%94-%60with%60-y-recursos)
 - []()
 
 
